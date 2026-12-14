@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+._*
+
+# Xcode 本地状态。保留共享 Scheme、工程和工作区配置。
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+# 构建、归档和测试产物
+DerivedData/
+/build/
+.build/
+*.xcarchive
+*.xcresult
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.profraw
+*.profdata
+
+# 签名及本地配置
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.p8
+*.pem
+*.key
+*.cer
+.env
+.env.*
+!.env.example
+
+# 运行报告和设备截图仅本地保留
+/docs/regression/reports/
